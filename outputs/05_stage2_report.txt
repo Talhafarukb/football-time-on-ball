@@ -1,0 +1,65 @@
+1. Every receipt has exactly one row (the two numbers must match)
+     source  receipts  timed_rows
+SkillCorner     12709       12709
+  StatsBomb     45338       45338
+
+2. SkillCorner: how receipts end, one-touch and longer kept apart
+           result          ending     touch  receipts  pct  median_seconds
+           action            pass    longer      9061 71.3             1.5
+           action            pass one-touch      2248 17.7             0.0
+           action            shot    longer       214  1.7             1.7
+           action            shot one-touch       115  0.9             0.0
+ended another way possession_loss    longer       859  6.8             1.7
+ended another way   foul_suffered    longer       121  1.0             1.4
+ended another way       clearance one-touch        33  0.3             0.0
+ended another way possession_loss one-touch        19  0.1             0.0
+ended another way   foul_suffered one-touch        17  0.1             0.0
+ended another way       clearance    longer        15  0.1             1.1
+ended another way         unknown    longer         5  0.0             0.7
+ended another way         unknown one-touch         2  0.0             0.0
+
+3. StatsBomb: how receipts end
+           result                    ending  receipts  pct  median_seconds
+           action                      pass     41112 90.7            1.25
+           action                      shot       945  2.1            0.57
+           action                   dribble       929  2.0            1.44
+ended another way                 lost ball      1705  3.8            0.41
+ended another way                  foul won       567  1.3            1.25
+ended another way              play stopped        27  0.1            1.17
+ended another way            foul committed        24  0.1            1.04
+ended another way ball went to someone else        15  0.0            0.00
+ended another way          nothing recorded        14  0.0             NaN
+
+4. Time to act: overall medians for receipts that led to an action
+                               grp  receipts  median_seconds  longest
+                  SkillCorner, all     11638            1.20   13.800
+SkillCorner, longer than one touch      9275            1.50   13.800
+            SkillCorner, one-touch      2363            0.00    0.000
+                    StatsBomb, all     42986            1.25   25.809
+
+5. StatsBomb has no one-touch flag. Actions with and without a carry first
+    actions  receipts  pct  median_seconds  exactly_zero  over_1_second
+   no carry      5991 13.9            0.00          3746           1093
+carry first     36995 86.1            1.39             0          24498
+
+6. StatsBomb: which events are behind the small groups
+                   ending       end_event  receipts
+             play stopped Injury Stoppage        27
+         nothing recorded            None        14
+ball went to someone else    Interception         7
+ball went to someone else       Clearance         4
+ball went to someone else            Pass         2
+ball went to someone else   Ball Recovery         1
+ball went to someone else           Carry         1
+
+7. Impossible values (all should be 0)
+ sc_negative_or_missing  sb_negative  sb_action_without_time
+                      0            0                       0
+
+8. StatsBomb: most events we had to look ahead (the search limit is 200)
+ furthest_event
+              6
+
+9. SkillCorner: share of passes and shots made within 1.5 seconds (one-touch included)
+ actions  within_1_5_seconds  pct
+   11638                7224 62.1

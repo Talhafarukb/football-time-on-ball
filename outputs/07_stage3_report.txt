@@ -1,0 +1,69 @@
+1. SkillCorner: receipts in each group
+pressure_group  receipts  pct
+ not pressured      6992 55.0
+     not rated       384  3.0
+     pressured      5333 42.0
+
+2. SkillCorner MAIN RESULT: seconds to pass or shot, more than one touch
+pressure_group  receipts  median_seconds  middle_half_from  middle_half_to
+ not pressured      6175             1.5               1.0             2.5
+     pressured      2948             1.4               0.9             2.6
+
+3. SkillCorner: one-touch share of actions
+pressure_group  actions  one_touch  pct_one_touch
+ not pressured     6851        676            9.9
+     not rated      348        196           56.3
+     pressured     4439       1491           33.6
+
+4. SkillCorner: median when one-touch actions are included as 0 seconds
+pressure_group  receipts  median_seconds
+ not pressured      6851             1.4
+     pressured      4439             0.9
+
+5. SkillCorner: how receipts end (percent of all receipts in the group)
+pressure_group  receipts  pct_pass_or_shot  lost_ball  pct_lost_ball  pct_foul_won
+ not pressured      6992              98.0        118            1.7           0.2
+     not rated       384              90.6         20            5.2           0.3
+     pressured      5333              83.2        740           13.9           2.3
+
+6. SkillCorner: all five levels (does the answer depend on the cut-off?)
+ level              label  all_receipts  longer_actions  median_seconds  pct_one_touch  pct_lost_ball
+     1        no_pressure          4189            3910             1.6            5.6            0.9
+     2       low_pressure          2803            2265             1.4           16.4            2.8
+     3    medium_pressure          3189            2024             1.4           29.4            8.7
+     4      high_pressure          1820             811             1.5           41.9           18.8
+     5 very_high_pressure           324             113             1.9           36.5           36.7
+
+7. SkillCorner: same comparison inside each match (more than one touch)
+ matches  pressured_quicker  same  pressured_slower  lowest_difference  highest_difference
+      20                 11     7                 2               -0.3                 0.3
+
+8. StatsBomb: seconds to pass, shot or dribble
+pressure_group  receipts  median_seconds  middle_half_from  middle_half_to  exactly_zero  pct_exactly_zero
+ not pressured     40486             1.3             0.661           2.359          3198               7.9
+     pressured      2500             0.2             0.032           0.939           548              21.9
+
+9. StatsBomb: the same without the actions at exactly 0 seconds
+pressure_group  receipts  median_seconds
+ not pressured     37288            1.41
+     pressured      1952            0.46
+
+10. StatsBomb: by type of action
+ ending pressure_group  receipts  median_seconds
+dribble  not pressured       700            1.80
+dribble      pressured       229            0.45
+   pass  not pressured     38938            1.30
+   pass      pressured      2174            0.17
+   shot  not pressured       848            0.71
+   shot      pressured        97            0.04
+
+11. StatsBomb: how receipts end (percent of all receipts in the group)
+pressure_group  receipts  pct_action  lost_ball  pct_lost_ball  pct_foul_won
+ not pressured     42138        96.1       1244            3.0           0.8
+     pressured      3200        78.1        461           14.4           7.2
+
+12. SkillCorner: could the unrated receipts change the one-touch result? (two extreme cases)
+                       version  pct_one_touch_pressured  pct_one_touch_not_pressured
+       unrated left out (used)                     33.6                          9.9
+    all unrated were pressured                     35.2                          9.9
+all unrated were not pressured                     33.6                         12.1

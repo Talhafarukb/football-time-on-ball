@@ -1,0 +1,120 @@
+1. Row counts for every table
+table_name  row_count
+sc_matches         20
+sc_lineups        719
+ sc_events      94361
+sb_matches         51
+sb_lineups       2587
+ sb_events     187924
+
+2. Matches without events, without lineups, or without exactly two teams (should be 0)
+     source  problem_matches
+SkillCorner                0
+  StatsBomb                0
+
+3. Events whose player is not in that match's lineup
+     source         event_type  events  players
+SkillCorner       off_ball_run       6        1
+SkillCorner on_ball_engagement       1        1
+SkillCorner     passing_option      27        1
+SkillCorner  player_possession       1        1
+
+4. SkillCorner events by type
+        event_type  events
+    passing_option   48308
+ player_possession   18710
+on_ball_engagement   17445
+      off_ball_run    9898
+
+5. SkillCorner receipts: missing values in the columns we need
+ receipts  no_duration  no_pressure_rating  no_end_type  unknown_end_type  no_one_touch  no_player  no_position  no_location
+    12709            0                 384            0                 7             0          0            0            0
+
+6. SkillCorner receipts: is the pressure rating missing at random? (one-touch vs longer)
+       receipt_type  receipts  min_seconds  max_seconds  no_pressure_rating  pct_missing
+more than one touch     10275          0.5         13.8                 174          1.7
+          one-touch      2434          0.0          0.0                 210          8.6
+
+7. SkillCorner receipts: pressure rating missing, by whether the start was matched to tracking
+ start_matched  receipts  no_pressure_rating  pct_missing
+             0       176                 176        100.0
+             1     12533                 208          1.7
+
+8. SkillCorner receipts: how many at each pressure level
+ level              label  receipts  pct
+   NaN               None       384  3.0
+   1.0        no_pressure      4189 33.0
+   2.0       low_pressure      2803 22.1
+   3.0    medium_pressure      3189 25.1
+   4.0      high_pressure      1820 14.3
+   5.0 very_high_pressure       324  2.5
+
+9. SkillCorner receipts per match, with missing and pressure shares
+ match_id       date       home_team       away_team  receipts  one_touch  no_rating  pct_low_or_more  pct_medium_or_more
+  1874553 2024-11-23     Brisbane FC Adelaide United       672        110         15             62.3                42.9
+  1886347 2024-11-30     Auckland FC       Newcastle       702        141         10             68.5                44.9
+  1899585 2024-12-07     Auckland FC Wellington P FC       574        118         13             75.2                51.9
+  1925299 2024-12-21     Brisbane FC     Perth Glory       743        135         29             60.5                35.7
+  1927964 2024-12-22  Western Sydney Wellington P FC       873        155          9             52.7                32.3
+  1953632 2024-12-31     CC Mariners  Melbourne City       733        127         18             54.7                31.5
+  1959846 2025-01-10  Melbourne V FC  Western United       640        118          9             68.1                49.0
+  1986691 2025-01-26  Western Sydney     Auckland FC       629        129         15             65.1                41.2
+  1996436 2025-02-01     Auckland FC    Macarthur FC       487         95         19             71.2                48.1
+  1996435 2025-02-01       Sydney FC Adelaide United       712        168         16             77.6                52.7
+  2006229 2025-03-07  Melbourne City    Macarthur FC       691        142         18             64.8                40.4
+  2006363 2025-03-08  Melbourne V FC     CC Mariners       669        142         18             70.5                45.0
+  2007448 2025-03-15     Perth Glory     Brisbane FC       608        121         26             67.4                41.9
+  2007721 2025-03-16     Auckland FC     CC Mariners       673        122         20             59.9                36.1
+  2010085 2025-04-05  Melbourne City     CC Mariners       672        112         22             58.3                35.7
+  2011166 2025-04-12 Wellington P FC  Melbourne V FC       449         86         24             77.6                58.4
+  2013725 2025-04-27  Western United       Sydney FC       564        119         28             71.8                48.1
+  2015213 2025-05-03  Western United     Auckland FC       547         97         18             69.6                44.0
+  2016236 2025-05-09  Western United Adelaide United       596        111         44             66.3                48.0
+  2017461 2025-05-17  Melbourne V FC     Auckland FC       475         86         13             74.5                55.2
+
+10. SkillCorner receipts: how they end
+       end_type  receipts
+           pass     11309
+possession_loss       878
+           shot       329
+  foul_suffered       138
+      clearance        48
+        unknown         7
+
+11. SkillCorner receipts: does duration equal (end frame - start frame) / 10? (mismatches should be 0)
+ mismatches
+          0
+
+12. SkillCorner receipts: shortest durations when there is more than one touch
+ seconds  receipts
+     0.5       341
+     0.6       407
+     0.7       490
+     0.8       526
+     0.9       579
+
+13. StatsBomb events by period (5 = penalty shoot-out)
+ period  matches  events
+      1       51   93657
+      2       51   88477
+      3        5    3036
+      4        5    2694
+      5        3      60
+
+14. StatsBomb events we need: missing values and pressure
+   event_type  events  no_player  no_position  no_location  no_possession  under_pressure  pct_under_pressure
+         Pass   53888          0            0            0              0            7326                13.6
+Ball Receipt*   51608          0            0            0              0            3282                 6.4
+        Carry   44157          0            0            0              0           11944                27.0
+         Shot    1340          0            0            0              0             387                28.9
+      Dribble    1289          0            0            0              0            1289               100.0
+
+15. StatsBomb ball receipts: completed or not
+                       outcome  receipts  under_pressure  pct_under_pressure
+Completed (no outcome written)     45338            3200                 7.1
+                    Incomplete      6270              82                 1.3
+
+16. Squad players and how many did not play
+     source  squad_players  did_not_play
+SkillCorner            719            96
+  StatsBomb           2587           998

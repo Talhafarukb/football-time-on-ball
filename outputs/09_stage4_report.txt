@@ -1,0 +1,156 @@
+1. SkillCorner: overall
+         grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+all receipts     2948   6175        1.4      1.5 -0.10 [-0.10, +0.00]         33.6        9.9 +23.7 [+22.3, +25.3] +12.2 [+11.0, +13.4]     
+
+2. SkillCorner: position
+           grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+   Centre-back      207   2711       1.20     1.40 -0.20 [-0.40, -0.10]         34.9        8.7 +26.2 [+19.9, +33.1]    +4.3 [+2.2, +6.6]     
+Centre-forward      446    159       1.55     1.80 -0.25 [-0.60, +0.10]         32.9       10.2 +22.8 [+15.9, +28.5] +16.1 [+14.4, +18.0]     
+     Full-back      686   1262       1.40     1.55 -0.15 [-0.30, +0.00]         29.6        8.2 +21.4 [+18.2, +24.4]   +8.0 [+5.4, +10.5]     
+    Goalkeeper       65    357       1.10     1.40 -0.30 [-0.40, -0.10]         50.4       10.3 +40.1 [+32.6, +47.8]    +1.0 [-2.9, +4.8]     
+    Midfielder      733   1315       1.30     1.50 -0.20 [-0.30, +0.00]         40.6       13.1 +27.6 [+24.9, +30.5]  +10.3 [+8.4, +12.4]     
+ Wide attacker      811    371       1.70     2.10 -0.40 [-0.60, -0.10]         27.3       11.5 +15.9 [+11.9, +19.3] +14.1 [+11.0, +17.2]     
+
+3. SkillCorner: third
+        grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+1 defensive      644   2029        1.2      1.5 -0.30 [-0.50, -0.20]         38.0        8.0 +29.9 [+26.2, +34.1]   +9.1 [+7.5, +10.9]     
+   2 middle     1046   3532        1.4      1.4 +0.00 [-0.10, +0.10]         36.7       10.8 +25.9 [+23.8, +28.1] +14.2 [+12.5, +16.0]     
+3 attacking     1258    614        1.7      1.6 +0.10 [+0.00, +0.20]         28.1       10.2 +17.8 [+15.5, +20.1]  +10.8 [+7.9, +13.7]     
+
+4. SkillCorner: lane
+               grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+       1 wide left      803   1150        1.5      1.6 -0.10 [-0.20, +0.15]         29.2        7.6 +21.6 [+17.8, +25.1] +15.7 [+13.3, +18.3]     
+ 2 half-space left      432   1122        1.4      1.6 -0.20 [-0.30, -0.10]         36.6        9.7 +26.8 [+22.9, +30.8]  +10.1 [+8.0, +12.1]     
+          3 centre      446   1749        1.3      1.5 -0.20 [-0.30, +0.00]         42.5       10.5 +31.9 [+28.3, +35.5]  +10.3 [+8.3, +12.5]     
+4 half-space right      420   1119        1.5      1.5 +0.00 [-0.20, +0.20]         39.0       10.8 +28.3 [+24.5, +32.3]  +11.1 [+9.0, +13.5]     
+      5 wide right      847   1035        1.5      1.4 +0.10 [+0.00, +0.20]         27.0       10.4 +16.6 [+13.2, +19.8]  +11.2 [+8.9, +13.3]     
+
+5. SkillCorner: zone 14
+    grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff           lost_diff note
+zone 14      126     66       1.35      1.3 +0.05 [-0.40, +0.30]         33.7        4.3 +29.3 [+19.9, +38.0] +13.7 [+7.1, +20.7]     
+
+6. SkillCorner: zone (third + lane)
+                             grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+       1 defensive | 1 wide left      142    236       1.20      1.5 -0.30 [-0.50, +0.00]         39.3        2.1 +37.2 [+30.0, +44.9]  +12.6 [+9.2, +16.2]     
+ 1 defensive | 2 half-space left       94    451       1.20      1.7 -0.50 [-0.70, -0.20]         39.0        8.0 +31.0 [+23.7, +37.7]   +7.7 [+3.9, +11.2]     
+          1 defensive | 3 centre      114    763       1.10      1.5 -0.40 [-0.60, -0.20]         45.7        9.1 +36.7 [+29.9, +42.8]    +6.3 [+3.4, +9.1]     
+1 defensive | 4 half-space right      113    418       1.20      1.6 -0.40 [-0.60, -0.15]         37.9        8.5 +29.4 [+20.0, +38.5]  +10.1 [+6.8, +13.3]     
+      1 defensive | 5 wide right      181    161       1.20      1.4 -0.20 [-0.50, +0.05]         29.8       10.1 +19.8 [+13.5, +25.9]   +8.1 [+4.4, +12.3]     
+          2 middle | 1 wide left      293    695       1.50      1.5 +0.00 [-0.20, +0.30]         32.3        8.4 +23.9 [+17.2, +30.3] +16.8 [+13.8, +19.9]     
+    2 middle | 2 half-space left      138    604       1.30      1.5 -0.20 [-0.40, +0.00]         41.8       11.2 +30.6 [+23.3, +38.7]  +13.2 [+8.9, +17.6]     
+             2 middle | 3 centre      160    919       1.40      1.4 +0.00 [-0.20, +0.30]         44.1       12.1 +31.9 [+25.9, +38.0]  +13.1 [+9.3, +17.9]     
+   2 middle | 4 half-space right      148    639       1.50      1.4 +0.10 [-0.20, +0.40]         42.0       11.6 +30.3 [+25.2, +35.4]  +12.0 [+8.0, +16.0]     
+         2 middle | 5 wide right      307    675       1.40      1.4 +0.00 [-0.20, +0.30]         30.4       10.4 +20.0 [+15.2, +24.7] +13.6 [+10.2, +17.0]     
+       3 attacking | 1 wide left      368    219       1.80      1.8 +0.00 [-0.30, +0.30]         21.2       10.2  +11.0 [+5.8, +16.1] +16.5 [+11.3, +21.8]     
+ 3 attacking | 2 half-space left      200     67       1.50      1.2 +0.30 [-0.15, +0.60]         31.0        8.2 +22.8 [+14.3, +31.1]   +5.4 [-2.9, +11.3]     
+          3 attacking | 3 centre      172     67       1.35      1.3 +0.05 [-0.35, +0.30]         38.4        4.3 +34.1 [+26.0, +41.4]  +10.5 [+5.0, +16.1]     
+3 attacking | 4 half-space right      159     62       1.80      1.3 +0.50 [+0.00, +0.95]         36.9       16.2 +20.7 [+12.1, +28.8]   +9.6 [+5.9, +13.8]     
+      3 attacking | 5 wide right      359    199       1.80      1.5 +0.30 [+0.00, +0.50]         22.1       10.8  +11.4 [+6.1, +16.4]   +9.0 [+4.7, +13.4]     
+
+7. SkillCorner: position + third
+                         grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff      note
+   Centre-back | 1 defensive    164.0   1239       1.20     1.50 -0.30 [-0.50, -0.20]         33.1        7.3 +25.7 [+17.9, +33.7]    +3.0 [+0.4, +5.9]          
+      Centre-back | 2 middle     26.0   1452       1.10     1.40                              48.0        9.7                                           TOO SMALL
+   Centre-back | 3 attacking     17.0     20       1.70     1.05                              26.1       16.7                                           TOO SMALL
+Centre-forward | 1 defensive     17.0     11       1.30     2.70                              43.3        0.0                                           TOO SMALL
+   Centre-forward | 2 middle    188.0     98       1.60     1.55 +0.05 [-0.50, +0.60]         36.1       13.3 +22.8 [+11.6, +31.1] +17.0 [+13.1, +21.5]          
+Centre-forward | 3 attacking    241.0     50       1.50     1.80 -0.30 [-0.60, -0.05]         29.3        5.7 +23.7 [+15.9, +32.4]  +12.4 [+5.4, +17.7]          
+     Full-back | 1 defensive    173.0    232       1.30     1.70 -0.40 [-0.70, -0.30]         34.2        5.7 +28.5 [+22.2, +34.6]   +8.4 [+5.0, +12.2]          
+        Full-back | 2 middle    231.0    820       1.40     1.55 -0.15 [-0.40, +0.20]         32.1        8.7 +23.4 [+18.8, +27.9]   +7.5 [+4.2, +11.3]          
+     Full-back | 3 attacking    282.0    210       1.60     1.50 +0.10 [-0.10, +0.30]         24.0        9.1  +14.9 [+6.2, +23.1]   +8.2 [+3.0, +12.9]          
+    Goalkeeper | 1 defensive     65.0    346       1.10     1.40 -0.30 [-0.45, -0.10]         50.4       10.4 +40.0 [+32.4, +47.9]    +0.9 [-3.0, +4.7]          
+       Goalkeeper | 2 middle      NaN     11        NaN     1.10                               NaN        8.3                                           TOO SMALL
+    Midfielder | 1 defensive    169.0    177       1.10     1.80 -0.70 [-1.10, -0.40]         40.9       11.9 +29.0 [+20.5, +36.6]   +8.7 [+5.2, +12.5]          
+       Midfielder | 2 middle    312.0    947       1.30     1.40 -0.10 [-0.30, +0.00]         43.3       13.6 +29.7 [+26.7, +33.2]  +10.6 [+7.5, +13.8]          
+    Midfielder | 3 attacking    252.0    191       1.55     1.40 +0.15 [-0.10, +0.40]         36.8       11.6 +25.3 [+19.9, +30.6]   +9.8 [+5.8, +14.1]          
+ Wide attacker | 1 defensive     56.0     24       1.40     2.30                              32.5        4.0                                           TOO SMALL
+    Wide attacker | 2 middle    289.0    204       1.70     2.00 -0.30 [-0.85, +0.00]         30.9       12.8 +18.0 [+10.7, +24.3] +17.2 [+13.3, +21.4]          
+ Wide attacker | 3 attacking    466.0    143       1.90     2.10 -0.20 [-0.60, +0.10]         24.2       10.6  +13.6 [+8.2, +18.5]  +11.8 [+6.7, +15.9]          
+
+8. StatsBomb: overall
+         grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+all receipts     2500  40486        0.2      1.3 -1.09 [-1.14, -1.04]         21.9        7.9 +14.0 [+11.5, +16.8] +11.5 [+10.3, +12.7]     
+
+9. StatsBomb: position
+           grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff           lost_diff note
+   Centre-back      188  11711       0.08     1.43 -1.35 [-1.40, -1.25]         27.1        4.1 +23.1 [+15.1, +31.5]   +3.9 [+1.2, +7.0]     
+Centre-forward      417   1872       0.27     0.64 -0.38 [-0.58, -0.01]         19.7       23.6    -3.9 [-9.0, +1.0] +12.1 [+8.5, +16.1]     
+     Full-back      334   7634       0.22     1.26 -1.04 [-1.13, -0.95]         20.1        6.5  +13.6 [+8.2, +19.0] +10.8 [+7.6, +14.0]     
+    Goalkeeper      178   1690       0.16     1.75 -1.60 [-1.74, -1.45]         26.4        4.3 +22.1 [+15.3, +29.1]   +0.5 [-0.2, +1.8]     
+    Midfielder      939  13454       0.16     1.17 -1.01 [-1.08, -0.94]         24.8       10.0 +14.9 [+11.6, +18.3]   +8.1 [+6.5, +9.8]     
+ Wide attacker      444   4125       0.39     1.46 -1.07 [-1.22, -0.93]         15.3        9.1   +6.2 [+2.5, +10.2] +11.1 [+7.7, +14.6]     
+
+10. StatsBomb: third
+        grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+1 defensive      535   9878       0.13     1.46 -1.33 [-1.39, -1.25]         26.5        6.1 +20.5 [+15.8, +25.2]    +6.2 [+4.2, +8.5]     
+   2 middle     1117  21163       0.19     1.28 -1.09 [-1.15, -1.02]         22.0        7.7 +14.3 [+11.0, +18.0]  +11.3 [+9.5, +13.2]     
+3 attacking      848   9445       0.30     1.16 -0.86 [-0.95, -0.77]         18.9       10.2   +8.6 [+5.6, +11.6] +13.4 [+11.5, +15.4]     
+
+11. StatsBomb: lane
+               grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+       1 wide left      560   9366       0.25     1.30 -1.05 [-1.14, -0.95]         19.5        7.3  +12.2 [+8.1, +16.3] +13.4 [+11.3, +15.7]     
+ 2 half-space left      362   6448       0.23     1.32 -1.09 [-1.23, -0.99]         20.7        8.4  +12.4 [+7.4, +17.2]  +10.9 [+8.0, +13.9]     
+          3 centre      636   9430       0.11     1.28 -1.17 [-1.24, -1.10]         28.1        9.2 +18.9 [+15.0, +23.1]   +8.0 [+5.7, +10.5]     
+4 half-space right      376   6218       0.19     1.28 -1.09 [-1.17, -1.00]         22.1        7.7 +14.4 [+10.0, +19.2]  +13.2 [+9.9, +16.6]     
+      5 wide right      566   9024       0.31     1.29 -0.98 [-1.08, -0.86]         18.0        7.0  +11.0 [+7.5, +14.9]  +12.2 [+9.4, +15.1]     
+
+12. StatsBomb: zone 14
+    grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not         quick_diff          lost_diff note
+zone 14      128    914       0.21     0.87 -0.65 [-0.78, -0.40]         22.7       13.7 +9.0 [+1.8, +16.3] +8.5 [+1.7, +16.0]     
+
+13. StatsBomb: zone (third + lane)
+                             grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff            lost_diff note
+       1 defensive | 1 wide left       91   1546       0.16     1.22 -1.07 [-1.18, -0.95]         27.5        8.5  +19.0 [+9.0, +27.8]  +11.7 [+6.0, +18.7]     
+ 1 defensive | 2 half-space left       84   1850       0.08     1.52 -1.44 [-1.52, -1.23]         27.4        6.3 +21.1 [+11.0, +31.1]  +10.1 [+5.2, +15.0]     
+          1 defensive | 3 centre      194   3179       0.20     1.67 -1.47 [-1.61, -1.33]         27.8        5.1 +22.7 [+16.3, +28.8]    +0.7 [-0.8, +2.6]     
+1 defensive | 4 half-space right       69   1781       0.08     1.55 -1.47 [-1.57, -1.35]         27.5        5.3 +22.3 [+10.8, +35.1]   +6.4 [+1.0, +13.1]     
+      1 defensive | 5 wide right       97   1522       0.20     1.24 -1.04 [-1.15, -0.64]         21.6        6.3  +15.3 [+5.8, +24.9]   +6.2 [+0.8, +13.2]     
+          2 middle | 1 wide left      277   4903       0.26     1.26 -1.01 [-1.13, -0.79]         19.5        7.1  +12.4 [+6.9, +18.5]  +12.4 [+8.7, +16.3]     
+    2 middle | 2 half-space left      152   3369       0.21     1.34 -1.14 [-1.25, -0.95]         20.4        8.1  +12.3 [+4.6, +20.3]   +8.1 [+4.2, +12.7]     
+             2 middle | 3 centre      234   4900       0.10     1.29 -1.19 [-1.27, -1.09]         29.9        8.2 +21.7 [+14.4, +29.8]   +9.0 [+5.7, +12.5]     
+   2 middle | 4 half-space right      168   3330       0.22     1.28 -1.06 [-1.19, -0.88]         22.0        7.7  +14.3 [+8.0, +20.7]  +12.8 [+7.6, +18.5]     
+         2 middle | 5 wide right      286   4661       0.23     1.26 -1.03 [-1.14, -0.90]         18.9        7.6  +11.3 [+6.6, +16.5]  +12.4 [+8.6, +16.4]     
+       3 attacking | 1 wide left      192   2917       0.33     1.42 -1.10 [-1.24, -0.97]         15.6        7.1   +8.6 [+3.5, +14.0] +15.6 [+10.8, +20.3]     
+ 3 attacking | 2 half-space left      126   1229       0.38     1.03 -0.65 [-0.81, -0.38]         16.7       12.3   +4.4 [-1.4, +10.6]  +12.0 [+6.3, +17.6]     
+          3 attacking | 3 centre      208   1351       0.09     0.40 -0.31 [-0.47, -0.11]         26.4       22.5   +3.9 [-2.6, +10.4]   +8.1 [+2.9, +13.4]     
+3 attacking | 4 half-space right      139   1107       0.29     0.97 -0.67 [-0.82, -0.31]         19.4       11.5   +8.0 [+0.6, +15.6]  +13.8 [+8.1, +19.4]     
+      3 attacking | 5 wide right      183   2841       0.55     1.38 -0.83 [-1.06, -0.55]         14.8        6.3   +8.4 [+3.3, +13.5] +14.7 [+10.3, +19.2]     
+
+14. StatsBomb: position + third
+                         grp  n_press  n_not  sec_press  sec_not            time_diff  quick_press  quick_not           quick_diff           lost_diff      note
+   Centre-back | 1 defensive     76.0   4653       0.08     1.53 -1.45 [-1.54, -1.22]         26.3        3.4 +23.0 [+13.1, +33.7]   +0.9 [-0.6, +3.8]          
+      Centre-back | 2 middle     80.0   6478       0.08     1.41 -1.33 [-1.40, -1.14]         28.8        3.7 +25.1 [+13.4, +38.2]  +5.3 [+0.9, +11.0]          
+   Centre-back | 3 attacking     32.0    580       0.10     0.95 -0.85 [-1.00, -0.67]         25.0       14.0  +11.0 [-2.4, +25.0]  +4.4 [-4.0, +13.8]          
+Centre-forward | 1 defensive      9.0     77       0.94     0.16                              11.1       29.9                                          TOO SMALL
+   Centre-forward | 2 middle    188.0    842       0.20     0.53 -0.32 [-0.48, +0.06]         17.0       26.6   -9.6 [-15.4, -3.7] +10.7 [+6.0, +15.6]          
+Centre-forward | 3 attacking    220.0    953       0.44     0.81 -0.37 [-0.70, +0.08]         22.3       20.4    +1.9 [-4.6, +8.3] +12.3 [+6.8, +17.8]          
+     Full-back | 1 defensive     70.0   1263       0.13     1.31 -1.18 [-1.31, -0.98]         22.9        6.3  +16.6 [+5.7, +28.0] +10.7 [+4.3, +18.9]          
+        Full-back | 2 middle    142.0   3908       0.27     1.27 -1.01 [-1.16, -0.88]         18.3        5.9  +12.4 [+4.9, +20.6]  +7.9 [+4.1, +11.8]          
+     Full-back | 3 attacking    122.0   2463       0.22     1.20 -0.98 [-1.10, -0.86]         20.5        7.5  +13.0 [+5.2, +21.5] +13.9 [+8.4, +19.3]          
+    Goalkeeper | 1 defensive    178.0   1677       0.16     1.76 -1.61 [-1.74, -1.45]         26.4        4.4 +22.1 [+15.3, +29.1]   +0.5 [-0.2, +1.8]          
+       Goalkeeper | 2 middle      NaN     13        NaN     1.35                               NaN        0.0                                          TOO SMALL
+    Midfielder | 1 defensive    162.0   1950       0.09     1.19 -1.10 [-1.19, -0.96]         32.1       11.4 +20.7 [+12.6, +29.1]   +3.8 [+0.1, +7.9]          
+       Midfielder | 2 middle    482.0   8193       0.15     1.22 -1.07 [-1.16, -0.99]         25.3        9.2 +16.1 [+11.7, +20.5]   +7.3 [+5.3, +9.5]          
+    Midfielder | 3 attacking    295.0   3311       0.26     1.04 -0.78 [-0.91, -0.58]         20.0       10.9   +9.1 [+4.5, +14.1] +10.8 [+7.0, +14.7]          
+ Wide attacker | 1 defensive     40.0    258       0.37     0.98 -0.61 [-0.88, -0.22]         15.0       17.8  -2.8 [-15.3, +10.8]  +8.3 [-1.7, +18.9]          
+    Wide attacker | 2 middle    225.0   1729       0.35     1.34 -0.99 [-1.12, -0.79]         19.1       10.4   +8.8 [+3.6, +14.2]  +9.9 [+6.0, +14.0]          
+ Wide attacker | 3 attacking    179.0   2138       0.42     1.66 -1.24 [-1.46, -0.91]         10.6        7.0    +3.6 [-1.6, +9.1] +13.3 [+8.1, +18.8]          
+
+15. Like for like: overall difference after matching on position AND third
+     source                  measure  cells  receipts_covered difference      interval_95
+SkillCorner     lost ball (% points)     12              5083     +10.72  [+9.14, +12.21]
+SkillCorner quick actions (% points)     12              5083     +22.86 [+20.92, +24.76]
+SkillCorner           time (seconds)     12              5083      -0.18   [-0.31, -0.10]
+  StatsBomb     lost ball (% points)     15              3174      +8.87  [+7.79, +10.02]
+  StatsBomb quick actions (% points)     15              3174      +9.93  [+7.53, +12.56]
+  StatsBomb           time (seconds)     15              3174      -0.93   [-0.99, -0.83]
+
+16. Receipts that could not be placed in a position group (should be 0)
+     source  no_position  no_zone
+SkillCorner            0        0
+  StatsBomb            0        0
+
+17. Is the time difference itself different in the defensive and attacking thirds?
+     source defensive attacking defensive_minus_attacking    interval_95
+SkillCorner     -0.30     +0.10                     -0.40 [-0.70, -0.30]
+  StatsBomb     -1.33     -0.86                     -0.46 [-0.57, -0.36]
